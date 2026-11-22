@@ -1,0 +1,9 @@
+<section class="module-panel" id="m-arp-sim" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">ARP Spoof / MITM Simulator <span style="color:var(--muted);font-weight:400;font-size:13px;">— educational walkthrough, packet diagrams, detection tips</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="arp-victim" placeholder="Victim IP" style="flex:1;min-width:160px;"><input class="field" id="arp-gateway" placeholder="Gateway IP" style="flex:1;min-width:160px;"><input class="field" id="arp-attacker" placeholder="Attacker MAC (optional)" style="flex:1;min-width:160px;"></div>
+    <div class="row" style="margin-bottom:10px;"><button class="btn" id="arp-sim">Simulate ARP poisoning</button><button class="btn2" id="arp-detect">How to detect</button></div>
+    <div class="out" id="arp-diag" style="margin-bottom:8px;font-size:12px;color:var(--muted);">Click simulate to see the ARP flow diagram.</div>
+  </div>
+  <div class="out" id="arp-out"><button class="copyout" data-copy="arp-out">Copy</button>Simulation steps…</div>
+</section>

@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-graphql-introspect" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">GraphQL Introspection Helper <span style="color:var(--muted);font-weight:400;font-size:13px;">— build schema-enumeration payloads</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="gql-type" value="introspect" checked> Introspection query</label><label class="chk"><input type="radio" name="gql-type" value="schema"> Schema dump</label><label class="chk"><input type="radio" name="gql-type" value="type"> Single type info</label></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="gql-type" placeholder="Type name (for Single type info)" style="flex:1;min-width:200px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="gql-pretty"> Pretty-print</label><label class="chk"><input type="checkbox" id="gql-minify"> Minify</label></div>
+    <button class="btn" id="gql-gen">Generate query</button>
+  </div>
+  <div class="out" id="gql-out"><button class="copyout" data-copy="gql-out">Copy</button>GraphQL query…</div>
+</section>

@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-entropy-analyzer" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Entropy Analyzer <span style="color:var(--muted);font-weight:400;font-size:13px;">— section/file entropy graph to spot packed or encrypted malware</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input type="file" id="en-file"><label class="chk" style="margin-left:8px;">Upload file</label></div>
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="en-hex" placeholder="Or paste hex dump here…" style="min-height:80px;"></textarea></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="en-window" placeholder="Window size (bytes)" value="256" style="max-width:140px;"><label class="chk"><input type="checkbox" id="en-packed"> Flag high entropy (>7.0)</label></div>
+    <button class="btn" id="en-calc">Calculate entropy</button>
+  </div>
+  <div class="out" id="en-out"><button class="copyout" data-copy="en-out">Copy</button>Entropy results…</div>
+</section>

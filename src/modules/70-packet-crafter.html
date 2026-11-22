@@ -1,0 +1,11 @@
+<section class="module-panel" id="m-packet-crafter" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Packet Crafter <span style="color:var(--muted);font-weight:400;font-size:13px;">— raw TCP/UDP/ICMP packets, hex view</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="pc-proto" value="tcp" checked> TCP</label><label class="chk"><input type="radio" name="pc-proto" value="udp"> UDP</label><label class="chk"><input type="radio" name="pc-proto" value="icmp"> ICMP</label></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="pc-src" placeholder="Source IP" style="flex:1;min-width:140px;"><input class="field" id="pc-dst" placeholder="Destination IP" style="flex:1;min-width:140px;"><input class="field" id="pc-sport" placeholder="Src port" value="0" style="max-width:100px;"><input class="field" id="pc-dport" placeholder="Dst port" value="80" style="max-width:100px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="pc-syn"> SYN</label><label class="chk"><input type="checkbox" id="pc-ack"> ACK</label><label class="chk"><input type="checkbox" id="pc-fin"> FIN</label><label class="chk"><input type="checkbox" id="pc-rst"> RST</label><label class="chk"><input type="checkbox" id="pc-psh"> PSH</label><label class="chk"><input type="checkbox" id="pc-urg"> URG</label></div>
+    <textarea class="field" id="pc-payload" placeholder="Payload (text or hex)…" style="min-height:60px;margin-top:8px;"></textarea>
+    <button class="btn" id="pc-gen">Build packet</button>
+  </div>
+  <div class="out" id="pc-out"><button class="copyout" data-copy="pc-out">Copy</button>Packet hex…</div>
+</section>

@@ -1,0 +1,9 @@
+<section class="module-panel" id="m-gpo-scan" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">GPO Misconfiguration Scanner <span style="color:var(--muted);font-weight:400;font-size:13px;">— dangerous GPO settings reference, checklist</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="gpo-restrict"> Restricted Groups</label><label class="chk"><input type="checkbox" id="gpo-scripts"> Startup/Shutdown scripts</label><label class="chk"><input type="checkbox" id="gpo-run"> Registry Run keys</label><label class="chk"><input type="checkbox" id="gpo-services"> Services</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="gpo-appxml"> AppLocker bypass</label><label class="chk"><input type="checkbox" id="gpo-pwpolicy"> Password policy</label><label class="chk"><input type="checkbox" id="gpo-audit"> Audit policy</label><label class="chk"><input type="checkbox" id="gpo-uac"> UAC settings</label></div>
+    <button class="btn" id="gpo-gen">Scan GPO settings</button>
+  </div>
+  <div class="out" id="gpo-out"><button class="copyout" data-copy="gpo-out">Copy</button>Findings & remediation…</div>
+</section>

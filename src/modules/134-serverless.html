@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-serverless" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Serverless Event Payload Builder <span style="color:var(--muted);font-weight:400;font-size:13px;">— craft S3, SNS, SQS, API Gateway event JSON for Lambda testing</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="sls-event" value="s3" checked> S3</label><label class="chk"><input type="radio" name="sls-event" value="sns"> SNS</label><label class="chk"><input type="radio" name="sls-event" value="sqs"> SQS</label><label class="chk"><input type="radio" name="sls-event" value="apigw"> API Gateway</label></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="sls-bucket" placeholder="Bucket name" style="flex:1;min-width:200px;"><input class="field" id="sls-key" placeholder="Object key" style="flex:1;min-width:200px;"></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="sls-topic" placeholder="SNS topic ARN" style="flex:1;min-width:200px;"><input class="field" id="sls-queue" placeholder="SQS queue URL" style="flex:1;min-width:200px;"></div>
+    <button class="btn" id="sls-gen">Generate event JSON</button>
+  </div>
+  <div class="out" id="sls-out"><button class="copyout" data-copy="sls-out">Copy</button>Serverless event JSON…</div>
+</section>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src {{SCRIPT_SRC}}; style-src 'unsafe-inline'{{STYLE_SELF}} https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data: blob:; connect-src https: http:; worker-src blob:; base-uri 'none'; form-action 'none'">
+<title>SENTINEL v6.5 — Security Toolkit</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+{{STYLES}}
+</head>
+<body>
+{{include:partials/overlays.html}}
+<div style="max-width:min(1700px,96vw);margin:0 auto;padding:18px 20px 40px;">
+{{include:partials/header.html}}
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;">
+{{include:partials/sidebar.html}}
+<main style="flex:1;min-width:300px;">
+{{MODULES}}
+</main></div>
+{{include:partials/footer.html}}
+</div>
+{{SCRIPTS}}
+</body>
+</html>

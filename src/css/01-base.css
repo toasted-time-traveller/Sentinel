@@ -1,0 +1,3 @@
+:root{--bg:#202024;--card:#2a2a2f;--text:#e8e5df;--muted:#9a978f;--accent:#c47046;--accent-soft:rgba(196,112,70,.16);--accent2:#7ba8b8;--accent2-soft:rgba(123,168,188,.14);--border:rgba(232,229,223,.12);--ok:#4ade80;--bad:#f87171;--warn:#fbbf24}
+html.light{--bg:#f5f4f0;--card:#ffffff;--text:#1a1a1a;--muted:#6b6b6b;--border:rgba(0,0,0,.1)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:"Chakra Petch",sans-serif}.mono{font-family:"JetBrains Mono",monospace}

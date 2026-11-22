@@ -1,0 +1,11 @@
+<section class="module-panel" id="m-csrf-forger" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">CSRF Request Forger <span style="color:var(--muted);font-weight:400;font-size:13px;">— build proof-of-concept forms / fetch requests</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="csrf-url" placeholder="Target URL (e.g. https://target.com/action)" style="flex:1;min-width:300px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="csrf-method" value="GET" checked> GET</label><label class="chk"><input type="radio" name="csrf-method" value="POST"> POST</label></div>
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="csrf-params" placeholder="key1=val1&key2=val2 (or JSON body)" style="min-height:60px;"></textarea></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="csrf-auto"> Auto-submit form</label><label class="chk"><input type="checkbox" id="csrf-fetch"> Fetch API version</label></div>
+    <button class="btn" id="csrf-gen">Generate PoC</button>
+  </div>
+  <div class="out" id="csrf-out"><button class="copyout" data-copy="csrf-out">Copy</button>PoC HTML…</div>
+</section>

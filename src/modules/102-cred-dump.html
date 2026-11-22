@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-cred-dump" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Credential Dumping Guide <span style="color:var(--muted);font-weight:400;font-size:13px;">— Mimikatz, proc dump, lsass, browser credential locations</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="cd-tool" value="mimikatz" checked> Mimikatz</label><label class="chk"><input type="radio" name="cd-tool" value="procdump"> Procdump</label><label class="chk"><input type="radio" name="cd-tool" value="lsass"> Lsass</label><label class="chk"><input type="radio" name="cd-tool" value="browser"> Browser creds</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="cd-sekurlsa"> sekurlsa::logonpasswords</label><label class="chk"><input type="checkbox" id="cd-dcsync"> DCSync</label><label class="chk"><input type="checkbox" id="cd-lsadump"> lsadump::sam</label><label class="chk"><input type="checkbox" id="cd-cache"> Cache dump</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="cd-chrome"> Chrome / Edge</label><label class="chk"><input type="checkbox" id="cd-firefox"> Firefox</label><label class="chk"><input type="checkbox" id="cd-wifi"> Wi-Fi passwords</label></div>
+    <button class="btn" id="cd-gen">Show commands</button>
+  </div>
+  <div class="out" id="cd-out"><button class="copyout" data-copy="cd-out">Copy</button>Commands & locations…</div>
+</section>

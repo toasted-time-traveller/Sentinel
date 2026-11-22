@@ -1,0 +1,11 @@
+<section class="module-panel" id="m-xss-gen" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">XSS Payload Generator <span style="color:var(--muted);font-weight:400;font-size:13px;">— reflected, stored, DOM-based by context</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="xss-ctx" value="html" checked> HTML body</label><label class="chk"><input type="radio" name="xss-ctx" value="attr"> Attribute</label><label class="chk"><input type="radio" name="xss-ctx" value="url"> URL / query</label><label class="chk"><input type="radio" name="xss-ctx" value="js"> JavaScript</label><label class="chk"><input type="radio" name="xss-ctx" value="svg"> SVG</label></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="xss-lhost" placeholder="Callback host (optional, e.g. your-collab.site)" style="flex:1;min-width:240px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="xss-encoder"> URL-encode payload</label><label class="chk"><input type="checkbox" id="xss-double"> Double-encode</label></div>
+    <input class="field" id="xss-filter" placeholder="WAF bypass keyword filter (comma-separated, e.g. script,alert,onerror)…" style="margin-top:8px;">
+    <button class="btn" id="xss-gen">Generate payloads</button>
+  </div>
+  <div class="out" id="xss-out"><button class="copyout" data-copy="xss-out">Copy</button>Payloads…</div>
+</section>

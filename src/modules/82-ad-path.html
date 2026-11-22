@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-ad-path" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">AD Path Preview <span style="color:var(--muted);font-weight:400;font-size:13px;">— upload BloodHound JSON, visualize shortest paths to high-value targets</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input type="file" id="ad-bh" accept=".json"><label class="chk" style="margin-left:8px;">Upload ingested AD JSON</label></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="ad-source" placeholder="Source user/computer" style="flex:1;min-width:200px;"><input class="field" id="ad-target" placeholder="Target (e.g. Domain Admins)" style="flex:1;min-width:200px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ad-dc"> Domain Controllers</label><label class="chk"><input type="checkbox" id="ad-da"> Domain Admins</label><label class="chk"><input type="checkbox" id="ad-eea"> Enterprise Admins</label></div>
+    <button class="btn" id="ad-find">Find shortest path</button>
+  </div>
+  <div class="out" id="ad-out"><button class="copyout" data-copy="ad-out">Copy</button>Attack path…</div>
+</section>

@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-token-impersonate" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Token Impersonation Helper <span style="color:var(--muted);font-weight:400;font-size:13px;">— steal_token / incognito commands, impersonation flow</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="ti-pid" placeholder="Target PID" style="max-width:120px;"><input class="field" id="ti-token" placeholder="Token name (optional)" style="flex:1;min-width:200px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ti-steal"> steal_token</label><label class="chk"><input type="checkbox" id="ti-incognito"> incognito</label><label class="chk"><input type="checkbox" id="ti-revert"> Rev2self</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ti-list"> List tokens</label><label class="chk"><input type="checkbox" id="ti-privs"> Privileges needed</label><label class="chk"><input type="checkbox" id="ti-flow"> Flow diagram</label></div>
+    <button class="btn" id="ti-gen">Generate commands</button>
+  </div>
+  <div class="out" id="ti-out"><button class="copyout" data-copy="ti-out">Copy</button>Impersonation steps…</div>
+</section>

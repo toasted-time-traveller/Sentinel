@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-nmap-parser" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Network Scan Parser <span style="color:var(--muted);font-weight:400;font-size:13px;">— parse Nmap XML / masscan output, summarize open ports</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input type="file" id="np-file" accept=".xml,.nmap,.txt"><label class="chk" style="margin-left:8px;">Upload scan output</label></div>
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="np-raw" placeholder="Or paste Nmap/grepable output here…" style="min-height:100px;"></textarea></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="np-open"> Open ports only</label><label class="chk"><input type="checkbox" id="np-service"> Show services</label><label class="chk"><input type="checkbox" id="np-vuln"> Flag likely-vuln ports</label></div>
+    <button class="btn" id="np-gen">Parse scan output</button>
+  </div>
+  <div class="out" id="np-out"><button class="copyout" data-copy="np-out">Copy</button>Summary…</div>
+</section>

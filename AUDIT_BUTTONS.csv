@@ -1,0 +1,208 @@
+module,button_id,label,classes,static_status,referencing_js
+,pal-close,✕,btn btn2,source reference found,01-core.js
+,theme-btn,Theme,btn btn2,source reference found,01-core.js
+,pal-open,Ctrl K,btn btn2,source reference found,01-core.js
+,export-btn,Export,btn btn2,source reference found,01-core.js
+,clear-btn,Clear,btn btn2,source reference found,01-core.js
+m-hash,h-cancel,Cancel,btn btn2,source reference found,02-hash-vault-passwords-regex.js
+m-hash,hash-gen,Hash,btn,source reference found,02-hash-vault-passwords-regex.js
+m-hash,,Copy,copyout,dynamic/no ID,
+m-enc,enc-gen,Encode / Decode,btn,source reference found,02-hash-vault-passwords-regex.js
+m-enc,,Copy,copyout,dynamic/no ID,
+m-vault,aes-enc-btn,Encrypt,btn,source reference found,02-hash-vault-passwords-regex.js; 14-self-test.js
+m-vault,aes-dec-btn,Decrypt,btn btn2,source reference found,02-hash-vault-passwords-regex.js; 14-self-test.js
+m-vault,rsa-gen,Generate RSA-2048,btn btn2,source reference found,02-hash-vault-passwords-regex.js
+m-pwgen,pg-btn,Generate,btn,source reference found,02-hash-vault-passwords-regex.js
+m-pwgen,,Copy,copyout,dynamic/no ID,
+m-pwstr,pwned-btn,Check breaches (k-anon),btn btn2,source reference found,02-hash-vault-passwords-regex.js
+m-pwstr,pwstr-gen,Check Strength,btn,source reference found,02-hash-vault-passwords-regex.js
+m-dns,dns-btn,Resolve,btn,source reference found,03-network-headers-dns-cipher.js
+m-dns,dm-btn,Compare 3 resolvers,btn,source reference found,03-network-headers-dns-cipher.js
+m-dns,ct-btn,Query CT logs,btn,source reference found,03-network-headers-dns-cipher.js
+m-head,hd-fetch-btn,Fetch,btn btn2,source reference found,03-network-headers-dns-cipher.js
+m-head,hd-example-btn,Example,btn btn2,source reference found,03-network-headers-dns-cipher.js
+m-head,hd-analyze-btn,Analyze,btn,source reference found,03-network-headers-dns-cipher.js
+m-head,hd-fix-btn,Generate fix,btn btn2,source reference found,05-security-analysis.js
+m-head,csp-btn,Evaluate CSP,btn,source reference found,03-network-headers-dns-cipher.js
+m-head,csp-ex,Example,btn btn2,source reference found,03-network-headers-dns-cipher.js
+m-head,cors-btn,Audit CORS,btn,source reference found,03-network-headers-dns-cipher.js
+m-priv,priv-btn,Run check,btn,source reference found,03-network-headers-dns-cipher.js
+m-jwt,jwt-verify-btn,Verify HS256 sig,btn btn2,source reference found,04-web-analyzer-hex-keys-ipv6.js
+m-jwt,jwt-gen,Decode JWT,btn,source reference found,03-network-headers-dns-cipher.js
+m-regex,rx-gen,Test Regex,btn,source reference found,02-hash-vault-passwords-regex.js
+m-privesc,pe-show,Show matching commands,btn,source reference found,21-redteam-postexploit.js
+m-privesc,,Copy,copyout,dynamic/no ID,
+m-lateral-move,lm-gen,Generate commands,btn,source reference found,21-redteam-postexploit.js
+m-lateral-move,,Copy,copyout,dynamic/no ID,
+m-cred-dump,cd-gen,Show commands,btn,source reference found,21-redteam-postexploit.js
+m-cred-dump,,Copy,copyout,dynamic/no ID,
+m-persistence,pers-gen,Show persistence commands,btn,source reference found,21-redteam-postexploit.js
+m-persistence,,Copy,copyout,dynamic/no ID,
+m-token-impersonate,ti-gen,Generate commands,btn,source reference found,21-redteam-postexploit.js
+m-token-impersonate,,Copy,copyout,dynamic/no ID,
+m-egress-tester,eg-gen,Show exfil commands,btn,source reference found,21-redteam-postexploit.js
+m-egress-tester,,Copy,copyout,dynamic/no ID,
+m-cipher,caesar-btn,Brute force 25 shifts,btn,source reference found,03-network-headers-dns-cipher.js; 14-self-test.js
+m-cipher,vig-btn,Run,btn,source reference found,03-network-headers-dns-cipher.js; 14-self-test.js
+m-cipher,xor-btn,Run,btn,source reference found,03-network-headers-dns-cipher.js; 14-self-test.js
+m-email-header,eh-analyze,Analyze headers,btn,source reference found,22-redteam-phishing.js
+m-email-header,,Copy,copyout,dynamic/no ID,
+m-phishing-detector,pk-scan,Scan source,btn,source reference found,22-redteam-phishing.js
+m-phishing-detector,,Copy,copyout,dynamic/no ID,
+m-url-expander,ue-expand,Expand URLs,btn,source reference found,22-redteam-phishing.js
+m-url-expander,,Copy,copyout,dynamic/no ID,
+m-typosquat,ts-gen,Generate variants,btn,source reference found,22-redteam-phishing.js
+m-typosquat,,Copy,copyout,dynamic/no ID,
+m-macro-analyzer,ma-scan,Analyze macro,btn,source reference found,22-redteam-phishing.js
+m-macro-analyzer,,Copy,copyout,dynamic/no ID,
+m-qr-decoder,qr-decode,Decode QR,btn,source reference found,22-redteam-phishing.js
+m-qr-decoder,,Copy,copyout,dynamic/no ID,
+m-tls,tls-btn,Decode,btn,source reference found,03-network-headers-dns-cipher.js
+m-pe-analyzer,pe-parse,Parse PE,btn,source reference found,23-redteam-malware.js
+m-pe-analyzer,,Copy,copyout,dynamic/no ID,
+m-yara,ya-test,Test rule,btn,source reference found,23-redteam-malware.js
+m-yara,,Copy,copyout,dynamic/no ID,
+m-string-extractor,se-extract,Extract strings,btn,source reference found,23-redteam-malware.js
+m-string-extractor,,Copy,copyout,dynamic/no ID,
+m-entropy-analyzer,en-calc,Calculate entropy,btn,source reference found,23-redteam-malware.js
+m-entropy-analyzer,,Copy,copyout,dynamic/no ID,
+m-sandbox-evasion,sa-check,Check evasion indicators,btn,source reference found,23-redteam-malware.js
+m-sandbox-evasion,,Copy,copyout,dynamic/no ID,
+m-c2-beacon,c2-gen,Generate beacon pattern,btn,source reference found,23-redteam-malware.js
+m-c2-beacon,,Copy,copyout,dynamic/no ID,
+m-sub,sub-btn,Calculate,btn,source reference found,02-hash-vault-passwords-regex.js; 14-self-test.js
+m-iam-analyzer,iam-scan,Analyze policy,btn,source reference found,24-redteam-cloud.js
+m-iam-analyzer,,Copy,copyout,dynamic/no ID,
+m-k8s-audit,k8s-audit,Audit manifest,btn,source reference found,24-redteam-cloud.js
+m-k8s-audit,,Copy,copyout,dynamic/no ID,
+m-dockerfile-linter,df-lint,Lint Dockerfile,btn,source reference found,24-redteam-cloud.js
+m-dockerfile-linter,,Copy,copyout,dynamic/no ID,
+m-cloud-ssrf,ssrf-gen,Show SSRF payloads,btn,source reference found,24-redteam-cloud.js
+m-cloud-ssrf,,Copy,copyout,dynamic/no ID,
+m-serverless,sls-gen,Generate event JSON,btn,source reference found,24-redteam-cloud.js
+m-serverless,,Copy,copyout,dynamic/no ID,
+m-uuid,uu-btn,Generate,btn,source reference found,02-hash-vault-passwords-regex.js; 14-self-test.js
+m-uuid,,Copy,copyout,dynamic/no ID,
+m-wordlist-gen,wl-gen,Generate Wordlist,btn,source reference found,25-redteam-passwords.js
+m-wordlist-gen,,Copy,copyout,dynamic/no ID,
+m-mask-gen,mk-gen,Build Mask,btn,source reference found,25-redteam-passwords.js
+m-mask-gen,,Copy,copyout,dynamic/no ID,
+m-hash-identifier,hi-identify,Identify hash,btn,source reference found,25-redteam-passwords.js
+m-hash-identifier,,Copy,copyout,dynamic/no ID,
+m-breach-check,bc-check,Check credentials,btn,source reference found,25-redteam-passwords.js
+m-breach-check,,Copy,copyout,dynamic/no ID,
+m-passphrase,pp-gen,Generate Passphrase,btn,source reference found,25-redteam-passwords.js
+m-passphrase,,Copy,copyout,dynamic/no ID,
+m-http,http-btn,Send,btn,source reference found,03-network-headers-dns-cipher.js
+m-magic,magic-btn,Auto-detect & decode,btn,source reference found,04-web-analyzer-hex-keys-ipv6.js
+m-hex,hex-btn,Hexdump,btn,source reference found,14-self-test.js; 04-web-analyzer-hex-keys-ipv6.js
+m-key,key-btn,Inspect,btn,source reference found,04-web-analyzer-hex-keys-ipv6.js
+m-ec,ec-btn,ECDH key exchange,btn,source reference found,04-web-analyzer-hex-keys-ipv6.js
+m-ec,ec-sign-btn,ECDSA sign+verify,btn btn2,source reference found,04-web-analyzer-hex-keys-ipv6.js
+m-v6,v6-btn,Calculate,btn,source reference found,14-self-test.js; 04-web-analyzer-hex-keys-ipv6.js
+m-web,wa-url-btn,Parse,btn,source reference found,04-web-analyzer-hex-keys-ipv6.js
+m-web,wa-cookie-btn,Analyze,btn,source reference found,04-web-analyzer-hex-keys-ipv6.js
+m-web,wa-curl-btn,Parse,btn,source reference found,04-web-analyzer-hex-keys-ipv6.js
+m-web,wa-json-btn,Format,btn,source reference found,04-web-analyzer-hex-keys-ipv6.js
+m-web,wa-epoch-btn,Convert,btn,source reference found,04-web-analyzer-hex-keys-ipv6.js
+m-web,wa-ua-btn,Parse,btn,source reference found,04-web-analyzer-hex-keys-ipv6.js
+m-cvss,cv-btn,Calculate,btn,source reference found,14-self-test.js; 05-security-analysis.js
+m-secret,sec-btn,Scan,btn,source reference found,14-self-test.js; 05-security-analysis.js
+m-ioc,ioc-ex,Extract,btn,source reference found,05-security-analysis.js
+m-ioc,ioc-df,Defang,btn btn2,source reference found,05-security-analysis.js
+m-ioc,ioc-rf,Refang,btn btn2,source reference found,05-security-analysis.js
+m-mail,mail-btn,Analyze,btn,source reference found,05-security-analysis.js
+m-auth,au-btn,Check,btn,source reference found,05-security-analysis.js
+m-totp,tp-btn,Generate / verify,btn,source reference found,14-self-test.js; 05-security-analysis.js
+m-url,url-btn,Analyze,btn,source reference found,05-security-analysis.js
+m-report,rep-dl,Download .md,btn,source reference found,05-security-analysis.js
+m-report,rep-clear,Clear,btn btn2,source reference found,05-security-analysis.js
+m-chain,ch-btn,Inspect chain,btn,source reference found,06-cert-chain.js
+m-log,log-btn,Analyze,btn,source reference found,07-logs-rdap-cidr-binary-passphrase.js
+m-rdap,rd-btn,Look up,btn,source reference found,07-logs-rdap-cidr-binary-passphrase.js
+m-cidr,cidr-merge,Merge,btn,source reference found,07-logs-rdap-cidr-binary-passphrase.js
+m-cidr,cidr-ovl,Find overlaps,btn btn2,source reference found,07-logs-rdap-cidr-binary-passphrase.js
+m-cidr,vlsm-btn,Plan VLSM,btn,source reference found,07-logs-rdap-cidr-binary-passphrase.js
+m-pass,pp-btn,Generate,btn,source reference found,07-logs-rdap-cidr-binary-passphrase.js
+m-deob,deob-btn,Peel layers,btn,source reference found,09-network-guard-deobfuscator-about.js
+m-guard,gd-clear,Clear log,btn btn2,source reference found,09-network-guard-deobfuscator-about.js
+m-about,st-btn,Run self-test,btn,source reference found,14-self-test.js
+m-pipe,pipe-clear,Clear steps,btn btn2,source reference found,11-pipeline-and-file-metadata.js
+m-pipe,pipe-exp,Export recipe,btn btn2,source reference found,11-pipeline-and-file-metadata.js
+m-pipe,pipe-imp,Import recipe,btn btn2,source reference found,11-pipeline-and-file-metadata.js
+m-shell,sh-btn,Scan,btn,source reference found,12-shell-indicator-scanner.js
+m-sast,sast-btn,Scan,btn,source reference found,13-source-and-repo-scanner.js
+m-ghscan,gh-btn,Scan repository,btn,source reference found,13-source-and-repo-scanner.js
+m-keyinsp,ki-btn,Inspect,btn,source reference found,15-key-docker-iac-diff.js
+m-diff,diff-btn,Compare,btn,source reference found,15-key-docker-iac-diff.js
+m-container,ctr-btn,Scan,btn,source reference found,15-key-docker-iac-diff.js
+m-iac,iac-btn,Scan,btn,source reference found,15-key-docker-iac-diff.js
+m-whois-dns,wd-lookup,Lookup,btn,source reference found,16-redteam-recon.js
+m-whois-dns,wd-rev,Reverse DNS,btn2,source reference found,16-redteam-recon.js
+m-whois-dns,,Copy,copyout,dynamic/no ID,
+m-ct-logs,ct-query,Query CT logs,btn,source reference found,16-redteam-recon.js
+m-ct-logs,,Copy,copyout,dynamic/no ID,
+m-subdomain-perm,sp-gen,Generate,btn,source reference found,16-redteam-recon.js
+m-subdomain-perm,,Copy,copyout,dynamic/no ID,
+m-port-ref,pr-gen,Generate reference,btn,source reference found,18-redteam-network.js
+m-port-ref,,Copy,copyout,dynamic/no ID,
+m-banner-analyzer,ba-analyze,Analyze,btn,source reference found,16-redteam-recon.js
+m-banner-analyzer,ba-clear,Clear,btn2,source reference found,16-redteam-recon.js
+m-banner-analyzer,,Copy,copyout,dynamic/no ID,
+m-ip-intel,ii-lookup,Lookup,btn,source reference found,16-redteam-recon.js
+m-ip-intel,,Copy,copyout,dynamic/no ID,
+m-xss-gen,xss-gen,Generate payloads,btn,source reference found,17-redteam-web.js
+m-xss-gen,,Copy,copyout,dynamic/no ID,
+m-sqli-helper,sqli-gen,Generate payloads,btn,source reference found,17-redteam-web.js
+m-sqli-helper,,Copy,copyout,dynamic/no ID,
+m-csrf-forger,csrf-gen,Generate PoC,btn,source reference found,17-redteam-web.js
+m-csrf-forger,,Copy,copyout,dynamic/no ID,
+m-dir-wordlist,dw-gen,Generate wordlist,btn,source reference found,17-redteam-web.js
+m-dir-wordlist,,Copy,copyout,dynamic/no ID,
+m-request-smuggler,rs-smug-gen,Build request,btn,source reference found,17-redteam-web.js
+m-request-smuggler,,Copy,copyout,dynamic/no ID,
+m-graphql-introspect,gql-gen,Generate query,btn,source reference found,17-redteam-web.js
+m-graphql-introspect,,Copy,copyout,dynamic/no ID,
+m-jwt-attack,jwa-gen,Build JWT,btn,source reference found,17-redteam-web.js
+m-jwt-attack,,Copy,copyout,dynamic/no ID,
+m-websocket-crafter,ws-gen,Build frame,btn,source reference found,17-redteam-web.js
+m-websocket-crafter,,Copy,copyout,dynamic/no ID,
+m-packet-crafter,pc-gen,Build packet,btn,source reference found,18-redteam-network.js
+m-packet-crafter,,Copy,copyout,dynamic/no ID,
+m-arp-sim,arp-sim,Simulate ARP poisoning,btn,source reference found,18-redteam-network.js
+m-arp-sim,arp-detect,How to detect,btn2,source reference found,18-redteam-network.js
+m-arp-sim,,Copy,copyout,dynamic/no ID,
+m-dns-spoof,ds-gen,Forge DNS response,btn,source reference found,18-redteam-network.js
+m-dns-spoof,,Copy,copyout,dynamic/no ID,
+m-smb-enum,smb-gen,Enumerate SMB,btn,source reference found,18-redteam-network.js
+m-smb-enum,,Copy,copyout,dynamic/no ID,
+m-ldap-inject,ldap-gen,Build LDAP payload,btn,source reference found,18-redteam-network.js
+m-ldap-inject,,Copy,copyout,dynamic/no ID,
+m-wifi-handshake,wh-analyze,Analyze capture,btn,source reference found,18-redteam-network.js
+m-wifi-handshake,,Copy,copyout,dynamic/no ID,
+m-nmap-parser,np-gen,Parse scan output,btn,source reference found,18-redteam-network.js
+m-nmap-parser,,Copy,copyout,dynamic/no ID,
+m-kerberoast,kr-gen,Generate commands,btn,source reference found,19-redteam-ad.js
+m-kerberoast,,Copy,copyout,dynamic/no ID,
+m-password-spray,ps-calc,Calculate safe spacing,btn,source reference found,19-redteam-ad.js
+m-password-spray,,Copy,copyout,dynamic/no ID,
+m-ad-path,ad-find,Find shortest path,btn,source reference found,19-redteam-ad.js
+m-ad-path,,Copy,copyout,dynamic/no ID,
+m-gpo-scan,gpo-gen,Scan GPO settings,btn,source reference found,19-redteam-ad.js
+m-gpo-scan,,Copy,copyout,dynamic/no ID,
+m-ntds,ntds-gen,Show extraction commands,btn,source reference found,19-redteam-ad.js
+m-ntds,,Copy,copyout,dynamic/no ID,
+m-golden-ticket,gt-gen,Build ticket,btn,source reference found,19-redteam-ad.js
+m-golden-ticket,,Copy,copyout,dynamic/no ID,
+m-reverse-shell,rs-gen,Generate shell,btn,source reference found,20-redteam-payload.js
+m-reverse-shell,,Copy,copyout,dynamic/no ID,
+m-bind-shell,bs-gen,Build listener,btn,source reference found,20-redteam-payload.js
+m-bind-shell,,Copy,copyout,dynamic/no ID,
+m-payload-encoder,pe-gen,Encode / Decode,btn,source reference found,20-redteam-payload.js
+m-payload-encoder,,Copy,copyout,dynamic/no ID,
+m-amsi-bypass,ab-gen,Show bypass snippet,btn,source reference found,20-redteam-payload.js
+m-amsi-bypass,,Copy,copyout,dynamic/no ID,
+m-script-obfuscator,ob-run,Obfuscate,btn,source reference found,23-redteam-malware.js
+m-script-obfuscator,,Copy,copyout,dynamic/no ID,
+m-shellcode,sc-gen,Format shellcode,btn,source reference found,20-redteam-payload.js
+m-shellcode,,Copy,copyout,dynamic/no ID,

@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-dns-spoof" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">DNS Spoofing Lab <span style="color:var(--muted);font-weight:400;font-size:13px;">— forge DNS responses, cache poisoning mechanics</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="ds-domain" placeholder="Target domain (victim.example.com)" style="flex:1;min-width:240px;"><input class="field" id="ds-spoofed" placeholder="Spoofed IP (1.2.3.4)" style="flex:1;min-width:160px;"></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="ds-ns" placeholder="Authoritative NS (optional)" style="flex:1;min-width:240px;"><input class="field" id="ds-txid" placeholder="Transaction ID (hex)" value="0000" style="max-width:120px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ds-cache"> Cache poisoning variant</label><label class="chk"><input type="checkbox" id="ds-bailiwick"> Bailiwick check bypass</label></div>
+    <button class="btn" id="ds-gen">Forge DNS response</button>
+  </div>
+  <div class="out" id="ds-out"><button class="copyout" data-copy="ds-out">Copy</button>Forged packet / explanation…</div>
+</section>

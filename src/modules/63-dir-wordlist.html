@@ -1,0 +1,11 @@
+<section class="module-panel" id="m-dir-wordlist" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Directory Brute-Force Wordlist <span style="color:var(--muted);font-weight:400;font-size:13px;">— common paths, files, sensitive exposures</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="dw-admin" checked> Admin panels</label><label class="chk"><input type="checkbox" id="dw-config" checked> Config / env files</label><label class="chk"><input type="checkbox" id="dw-backup"> Backups</label><label class="chk"><input type="checkbox" id="dw-git"> .git / .svn</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="dw-upload"> Uploads</label><label class="chk"><input type="checkbox" id="dw-api"> API endpoints</label><label class="chk"><input type="checkbox" id="dw-database"> DB dumps</label><label class="chk"><input type="checkbox" id="dw-log"> Logs</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="dw-ext"> Add extensions</label><input class="field" id="dw-exts" value=".php,.asp,.aspx,.jsp,.bak,.old,.zip,.tar,.sql,.env,.gitignore" placeholder="extensions" style="flex:1;min-width:200px;"></div>
+    <input class="field" id="dw-prefix" placeholder="Custom prefix (e.g. /api/v1/)" style="margin-top:8px;">
+    <button class="btn" id="dw-gen">Generate wordlist</button>
+  </div>
+  <div class="out" id="dw-out"><button class="copyout" data-copy="dw-out">Copy</button>Wordlist entries…</div>
+</section>

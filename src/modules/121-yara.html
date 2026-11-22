@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-yara" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">YARA Rule Notes (no execution) <span style="color:var(--muted);font-weight:400;font-size:13px;">— reference only; does not execute rules</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="ya-rule" placeholder="rule example { strings: $a = \"malware\" condition: $a }" style="min-height:100px;"></textarea></div>
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="ya-target" placeholder="Target content to scan…" style="min-height:80px;"></textarea></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ya-nocase"> nocase</label><label class="chk"><input type="checkbox" id="ya-wide"> wide</label><label class="chk"><input type="checkbox" id="ya-fullword"> fullword</label><label class="chk"><input type="checkbox" id="ya-private"> private</label></div>
+    <button class="btn" id="ya-test">Explain rule limitations</button>
+  </div>
+  <div class="out" id="ya-out"><button class="copyout" data-copy="ya-out">Copy</button>No YARA evaluation is performed.</div>
+</section>

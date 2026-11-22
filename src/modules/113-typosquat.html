@@ -1,0 +1,11 @@
+<section class="module-panel" id="m-typosquat" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Typosquatting / Lookalike Domain Generator <span style="color:var(--muted);font-weight:400;font-size:13px;">— homoglyphs, bitsquatting, omission, addition, replacement</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="ts-domain" placeholder="example.com" style="flex:1;min-width:240px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ts-homoglyph"> Homoglyph / IDN</label><label class="chk"><input type="checkbox" id="ts-bitsquat"> Bitsquatting</label><label class="chk"><input type="checkbox" id="ts-omission"> Omission</label><label class="chk"><input type="checkbox" id="ts-addition"> Addition</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ts-replacement"> Replacement</label><label class="chk"><input type="checkbox" id="ts-soundslike"> Sounds-like</label><label class="chk"><input type="checkbox" id="ts-doublestrike"> Double-strike</label></div>
+    <div class="out" id="ts-count" style="margin-bottom:8px;font-size:12px;color:var(--muted);">0 variants</div>
+    <button class="btn" id="ts-gen">Generate variants</button>
+  </div>
+  <div class="out" id="ts-out"><button class="copyout" data-copy="ts-out">Copy</button>Lookalike domains…</div>
+</section>

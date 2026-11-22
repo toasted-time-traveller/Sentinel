@@ -1,0 +1,11 @@
+<section class="module-panel" id="m-cloud-ssrf" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Cloud SSRF Helper <span style="color:var(--muted);font-weight:400;font-size:13px;">— metadata endpoints, bypass techniques</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="ssrf-cloud" value="aws" checked> AWS</label><label class="chk"><input type="radio" name="ssrf-cloud" value="gcp"> GCP</label><label class="chk"><input type="radio" name="ssrf-cloud" value="azure"> Azure</label></div>
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="ssrf-endpoint" placeholder="Paste target URL to test against metadata endpoints…" style="min-height:60px;margin-bottom:8px;"></textarea></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ssrf-redirect"> Open redirect bypass</label><label class="chk"><input type="checkbox" id="ssrf-dnsrebind"> DNS rebinding</label><label class="chk"><input type="checkbox" id="ssrf-ipv6"> IPv6 bypass</label><label class="chk"><input type="checkbox" id="ssrf-octal"> Octal IP bypass</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ssrf-169254"> 169.254.169.254</label><label class="chk"><input type="checkbox" id="ssrf-metadata"> Metadata endpoints</label></div>
+    <button class="btn" id="ssrf-gen">Show SSRF payloads</button>
+  </div>
+  <div class="out" id="ssrf-out"><button class="copyout" data-copy="ssrf-out">Copy</button>SSRF payloads & endpoints…</div>
+</section>

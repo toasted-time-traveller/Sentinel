@@ -1,0 +1,6 @@
+<section class="module-panel" id="m-vault" style="display:none;">
+<h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">AES &amp; RSA Vault <span style="color:var(--muted);font-weight:400;font-size:13px;">— AES-256-GCM · RSA-2048 keypair</span></h2>
+<div class="card" style="margin-bottom:12px;"><input type="password" class="field" id="aes-pass" placeholder="passphrase" style="margin-bottom:10px;"><textarea class="field" id="aes-in" placeholder="plaintext or base64 blob…" style="min-height:70px;margin-bottom:10px;"></textarea><div class="row"><button class="btn" id="aes-enc-btn"><i class="ri-lock-line"></i>Encrypt</button><button class="btn btn2" id="aes-dec-btn"><i class="ri-lock-unlock-line"></i>Decrypt</button><button class="btn btn2" id="rsa-gen"><i class="ri-key-2-line"></i>Generate RSA-2048</button></div></div>
+<div class="out" id="aes-out" style="margin-bottom:12px;">AES result…</div>
+<div class="out" id="rsa-out" style="max-height:260px;overflow:auto;">RSA result…</div>
+</section>

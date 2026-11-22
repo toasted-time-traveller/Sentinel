@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-ldap-inject" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">LDAP Enumeration Helper <span style="color:var(--muted);font-weight:400;font-size:13px;">— filter injection payloads, attribute enumeration</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="ldap-type" value="filter" checked> Filter injection</label><label class="chk"><input type="radio" name="ldap-type" value="blind"> Blind LDAP</label><label class="chk"><input type="radio" name="ldap-type" value="enum"> Attribute enumeration</label></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="ldap-attr" placeholder="Target attribute (e.g. userPassword, cn)" style="flex:1;min-width:240px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ldap-wildcard"> Wildcard (*)</label><label class="chk"><input type="checkbox" id="ldap-or"> OR injection</label><label class="chk"><input type="checkbox" id="ldap-and"> AND injection</label></div>
+    <button class="btn" id="ldap-gen">Build LDAP payload</button>
+  </div>
+  <div class="out" id="ldap-out"><button class="copyout" data-copy="ldap-out">Copy</button>LDAP payloads…</div>
+</section>

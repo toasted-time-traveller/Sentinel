@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-amsi-bypass" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">AMSI / ETW Bypass Snippets <span style="color:var(--muted);font-weight:400;font-size:13px;">— PowerShell AMSI bypass strings, ETW patches</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="ab-type" value="amsi" checked> AMSI bypass</label><label class="chk"><input type="radio" name="ab-type" value="etw"> ETW patch</label><label class="chk"><input type="radio" name="ab-type" value="clr"> CLR host bypass</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ab-winapi"> WinAPI method</label><label class="chk"><input type="checkbox" id="ab-string"> String reflection</label><label class="chk"><input type="checkbox" id="ab-reflect"> Reflection method</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ab-aminit"> AmsiInitFailed</label><label class="chk"><input type="checkbox" id="ab-scan"> AmsiScanBuffer patch</label></div>
+    <button class="btn" id="ab-gen">Show bypass snippet</button>
+  </div>
+  <div class="out" id="amsi-out"><button class="copyout" data-copy="amsi-out">Copy</button>Bypass snippet…</div>
+</section>

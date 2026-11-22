@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-bind-shell" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Bind Shell / Listener Helper <span style="color:var(--muted);font-weight:400;font-size:13px;">— listener setup commands, firewall rule templates</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="bs-tool" value="nc" checked> netcat</label><label class="chk"><input type="radio" name="bs-tool" value="socat"> socat</label><label class="chk"><input type="radio" name="bs-tool" value="openssl"> openssl</label><label class="chk"><input type="radio" name="bs-tool" value="powershell"> PowerShell</label></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="bs-port" placeholder="Listen port" value="4444" style="max-width:120px;"><input class="field" id="bs-iface" placeholder="Interface (0.0.0.0)" style="flex:1;min-width:180px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="bs-firewall"> Firewall rules (iptables/ufw/nft)</label><label class="chk"><input type="checkbox" id="bs-persist"> Persistent listener</label></div>
+    <button class="btn" id="bs-gen">Build listener</button>
+  </div>
+  <div class="out" id="bs-out"><button class="copyout" data-copy="bs-out">Copy</button>Listener commands…</div>
+</section>

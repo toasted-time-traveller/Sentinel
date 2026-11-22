@@ -1,0 +1,11 @@
+<section class="module-panel" id="m-persistence" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Persistence Mechanism Catalog <span style="color:var(--muted);font-weight:400;font-size:13px;">— Windows & Linux autostart locations</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="pers-os" value="windows" checked> Windows</label><label class="chk"><input type="radio" name="pers-os" value="linux"> Linux</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="pers-run"> Run keys</label><label class="chk"><input type="checkbox" id="pers-services"> Services</label><label class="chk"><input type="checkbox" id="pers-tasks"> Scheduled tasks</label><label class="chk"><input type="checkbox" id="pers-wmi"> WMI event consumers</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="pers-bho"> Browser helper objects</label><label class="chk"><input type="checkbox" id="pers-cron"> Cron</label><label class="chk"><input type="checkbox" id="pers-systemd"> Systemd</label><label class="chk"><input type="checkbox" id="pers-bashrc"> .bashrc / profile</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="pers-ssh"> SSH authorized_keys</label></div>
+    <button class="btn" id="pers-gen">Show persistence commands</button>
+  </div>
+  <div class="out" id="pers-out"><button class="copyout" data-copy="pers-out">Copy</button>Persistence commands…</div>
+</section>

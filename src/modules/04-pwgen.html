@@ -1,0 +1,6 @@
+<section class="module-panel" id="m-pwgen" style="display:none;">
+<h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Password Generator</h2>
+<div class="card" style="margin-bottom:12px;"><div class="row" style="margin-bottom:12px;"><label class="chk"><input type="checkbox" id="pg-upper" checked> A-Z</label><label class="chk"><input type="checkbox" id="pg-lower" checked> a-z</label><label class="chk"><input type="checkbox" id="pg-digit" checked> 0-9</label><label class="chk"><input type="checkbox" id="pg-sym"> Symbols</label><label class="chk"><input type="checkbox" id="pg-ambig"> Exclude ambiguous</label></div>
+<div class="row" style="margin-bottom:12px;"><span class="label" style="margin:0;">Len: <span id="pg-len-val" class="mono" style="color:var(--accent);">20</span></span><input type="range" id="pg-len" min="6" max="64" value="20" style="flex:1;min-width:100px;accent-color:var(--accent);"><span class="label" style="margin:0;">N: <span id="pg-cnt-val" class="mono" style="color:var(--accent);">1</span></span><input type="range" id="pg-cnt" min="1" max="20" value="1" style="width:80px;accent-color:var(--accent);"></div>
+<button class="btn" id="pg-btn"><i class="ri-refresh-line"></i>Generate</button></div><div class="out" id="pg-out"><button class="copyout" data-copy="pg-out">Copy</button>Click Generate…</div>
+</section>

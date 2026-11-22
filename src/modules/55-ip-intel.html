@@ -1,0 +1,8 @@
+<section class="module-panel" id="m-ip-intel" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">IP Intelligence <span style="color:var(--muted);font-weight:400;font-size:13px;">— ASN, country, org, IP range, reputation hints</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="ii-ip" placeholder="8.8.8.8 or 1.1.1.1/32" style="flex:1;min-width:200px;"><button class="btn" id="ii-lookup">Lookup</button><span class="pill" style="background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent);font-size:11px;">NETWORK</span></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ii-asn"> ASN info</label><label class="chk"><input type="checkbox" id="ii-geo"> Geolocation</label><label class="chk"><input type="checkbox" id="ii-range"> IP range / CIDR</label><label class="chk"><input type="checkbox" id="ii-rep"> Reputation hints</label></div>
+  </div>
+  <div class="out" id="ii-out"><button class="copyout" data-copy="ii-out">Copy</button>Intelligence…</div>
+</section>

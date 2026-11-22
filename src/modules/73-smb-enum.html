@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-smb-enum" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">SMB Enumeration Helper <span style="color:var(--muted);font-weight:400;font-size:13px;">— null sessions, admin shares, misconfig reference</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="smb-target" placeholder="Target IP or hostname" style="flex:1;min-width:240px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="smb-null" checked> Null session</label><label class="chk"><input type="checkbox" id="smb-admin"> Admin shares (C$, ADMIN$, IPC$)</label><label class="chk"><input type="checkbox" id="smb-vuln"> Known vulns (EternalBlue, etc.)</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="smb-enumshares"> Enumerate shares</label><label class="chk"><input type="checkbox" id="smb-enumusers"> Enumerate users</label><label class="chk"><input type="checkbox" id="smb-policy"> Password policy</label></div>
+    <button class="btn" id="smb-gen">Enumerate SMB</button>
+  </div>
+  <div class="out" id="smb-out"><button class="copyout" data-copy="smb-out">Copy</button>Commands & findings…</div>
+</section>

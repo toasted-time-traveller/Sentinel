@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-macro-analyzer" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Malicious Macro Analyzer <span style="color:var(--muted);font-weight:400;font-size:13px;">— highlight suspicious VBA keywords, base64, AutoOpen</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="ma-vba" placeholder="Paste VBA macro code here…" style="min-height:140px;"></textarea></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ma-shell"> Shell / CreateObject</label><label class="chk"><input type="checkbox" id="ma-auto"> AutoOpen / Auto_Open</label><label class="chk"><input type="checkbox" id="ma-b64"> base64 / hex strings</label><label class="chk"><input type="checkbox" id="ma-curdir"> CurDir / environment</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ma-powershell"> PowerShell calls</label><label class="chk"><input type="checkbox" id="ma-winapi"> WinAPI calls</label><label class="chk"><input type="checkbox" id="ma-dll"> DllCall / callbacks</label></div>
+    <button class="btn" id="ma-scan">Analyze macro</button>
+  </div>
+  <div class="out" id="ma-out"><button class="copyout" data-copy="ma-out">Copy</button>Suspicious indicators…</div>
+</section>

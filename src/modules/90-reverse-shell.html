@@ -1,0 +1,11 @@
+<section class="module-panel" id="m-reverse-shell" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Reverse Shell Generator <span style="color:var(--muted);font-weight:400;font-size:13px;">— one-liners by OS and shell type</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="rs-lhost" placeholder="LHOST (your IP)" style="flex:1;min-width:180px;"><input class="field" id="rs-lport" placeholder="LPORT" value="4444" style="max-width:120px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="rs-bash"> Bash</label><label class="chk"><input type="checkbox" id="rs-sh"> sh</label><label class="chk"><input type="checkbox" id="rs-python"> Python</label><label class="chk"><input type="checkbox" id="rs-php"> PHP</label><label class="chk"><input type="checkbox" id="rs-perl"> Perl</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="rs-ruby"> Ruby</label><label class="chk"><input type="checkbox" id="rs-nc"> Netcat</label><label class="chk"><input type="checkbox" id="rs-powershell"> PowerShell</label><label class="chk"><input type="checkbox" id="rs-msf"> msfvenom stager</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="rs-encoded"> Base64-encode payload</label><label class="chk"><input type="checkbox" id="rs-tty"> Allocate TTY</label></div>
+    <button class="btn" id="rs-gen">Generate shell</button>
+  </div>
+  <div class="out" id="rshell-out"><button class="copyout" data-copy="rshell-out">Copy</button>One-liners…</div>
+</section>

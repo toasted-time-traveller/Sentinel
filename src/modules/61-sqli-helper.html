@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-sqli-helper" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">SQL Injection Helper <span style="color:var(--muted);font-weight:400;font-size:13px;">— error-based, union-based, blind by DB engine</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="sqli-db" value="mysql" checked> MySQL</label><label class="chk"><input type="radio" name="sqli-db" value="pg"> PostgreSQL</label><label class="chk"><input type="radio" name="sqli-db" value="mssql"> MSSQL</label><label class="chk"><input type="radio" name="sqli-db" value="oracle"> Oracle</label><label class="chk"><input type="radio" name="sqli-db" value="sqlite"> SQLite</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="sqli-type" value="error" checked> Error-based</label><label class="chk"><input type="radio" name="sqli-type" value="union"> Union-based</label><label class="chk"><input type="radio" name="sqli-type" value="blind"> Blind (boolean)</label><label class="chk"><input type="radio" name="sqli-type" value="time"> Blind (time)</label></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="sqli-cols" placeholder="Number of columns (for UNION)" value="3" style="max-width:160px;"><input class="field" id="sqli-tbl" placeholder="Target table (optional)" style="flex:1;min-width:200px;"></div>
+    <button class="btn" id="sqli-gen">Generate payloads</button>
+  </div>
+  <div class="out" id="sqli-out"><button class="copyout" data-copy="sqli-out">Copy</button>Payloads…</div>
+</section>

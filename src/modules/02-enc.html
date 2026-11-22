@@ -1,0 +1,11 @@
+<section class="module-panel" id="m-enc" style="display:none;">
+<h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Encoder / Decoder <span style="color:var(--muted);font-weight:400;font-size:13px;">— Base64/32/Hex/URL/HTML/Caesar</span></h2>
+<div class="card" style="margin-bottom:12px;">
+<div class="row" style="margin-bottom:12px;">
+<label class="chk"><input type="radio" name="enc-mode" value="b64" checked> Base64</label><label class="chk"><input type="radio" name="enc-mode" value="b32"> Base32</label><label class="chk"><input type="radio" name="enc-mode" value="hex"> Hex</label><label class="chk"><input type="radio" name="enc-mode" value="url"> URL</label><label class="chk"><input type="radio" name="enc-mode" value="html"> HTML</label><label class="chk"><input type="radio" name="enc-mode" value="rot"> Caesar</label>
+</div>
+<div class="row" style="margin-bottom:12px;"><label class="chk"><input type="radio" name="enc-dir" value="enc" checked> Encode</label><label class="chk"><input type="radio" name="enc-dir" value="dec"> Decode</label></div>
+<span class="label">Caesar shift (Caesar mode only; 13 = ROT13)</span><input type="number" class="field" id="enc-shift" value="13" min="-25" max="25" aria-label="Caesar shift" style="margin-bottom:8px;max-width:180px;"><textarea class="field" id="enc-in" placeholder="Enter text…"></textarea>
+    <button class="btn" id="enc-gen">Encode / Decode</button>
+</div><div class="out" id="enc-out"><button class="copyout" data-copy="enc-out">Copy</button>Output…</div>
+</section>

@@ -1,0 +1,17 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const ctx={Uint8Array,Array,btoa};vm.createContext(ctx);
+vm.runInContext(fs.readFileSync('src/js/00d-byte-formatter.js','utf8'),ctx);
+const {parse,format}=ctx.SentinelByteFormatter;
+assert.strictEqual(format(parse('90 90 cc',false),'hex'),'9090cc');
+assert.strictEqual(format(parse('\\x90\\x90\\xcc',true),'hex'),'9090cc');
+assert.strictEqual(format(parse('0x90, 0xcc',true),'hex'),'90cc');
+assert.strictEqual(format(parse('90cc',false),'py'),'buf = b"\\x90\\xcc"');
+assert.strictEqual(format(parse('90cc',false),'b64'),'kMw=');
+assert.strictEqual(format(parse('90cc',false),'c'),'unsigned char buf[] = { 0x90, 0xcc };');
+assert.strictEqual(format(parse('',false),'hex'),'');
+for(const bad of ['abc','90xx','90 zz','90g0'])assert.throws(()=>parse(bad,true),/Invalid|Incomplete/);
+assert.throws(()=>parse('\\x90',false),/Enable/);
+assert.throws(()=>parse('0x90,',false),/Enable/);
+assert.throws(()=>parse('aa'.repeat(1000001),false),/limit|exceeds/i);
+assert.throws(()=>format(parse('aa',false),'unknown'),/Unsupported/);
+console.log('PASS: byte formatter parses valid bytes, rejects malformed data, handles all output formats');

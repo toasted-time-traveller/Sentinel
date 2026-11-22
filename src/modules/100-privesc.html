@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-privesc" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Privilege Escalation Checklist <span style="color:var(--muted);font-weight:400;font-size:13px;">— Linux & Windows vectors with copyable commands</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="pe-os" value="linux" checked> Linux</label><label class="chk"><input type="radio" name="pe-os" value="windows"> Windows</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="pe-kernel"> Kernel exploits</label><label class="chk"><input type="checkbox" id="pe-sudo"> Sudo misconfig</label><label class="chk"><input type="checkbox" id="pe-suid"> SUID binaries</label><label class="chk"><input type="checkbox" id="pe-cron"> Cron jobs</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="pe-write"> Writable /etc/passwd</label><label class="chk"><input type="checkbox" id="pe-service"> Unquoted service paths</label><label class="chk"><input type="checkbox" id="pe-registry"> Registry run keys</label><label class="chk"><input type="checkbox" id="pe-always"> AlwaysInstallElevated</label></div>
+    <button class="btn" id="pe-show">Show matching commands</button>
+  </div>
+  <div class="out" id="pe-out"><button class="copyout" data-copy="pe-out">Copy</button>Checklist & commands…</div>
+</section>

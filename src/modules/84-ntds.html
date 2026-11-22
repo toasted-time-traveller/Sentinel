@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-ntds" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">NTDS.dit Extraction Guide <span style="color:var(--muted);font-weight:400;font-size:13px;">— volume shadow copy, ntdsutil, secretsdump commands</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="ntds-method" value="vss" checked> Volume Shadow Copy</label><label class="chk"><input type="radio" name="ntds-method" value="ntdsutil"> ntdsutil</label><label class="chk"><input type="radio" name="ntds-method" value="secretsdump"> secretsdump.py</label></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="ntds-dc" placeholder="Domain controller IP/hostname" style="flex:1;min-width:240px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ntds-dcsync"> DCSync</label><label class="chk"><input type="checkbox" id="ntds-krbtgt"> Extract KRBTGT</label><label class="chk"><input type="checkbox" id="ntds-history"> Password history</label></div>
+    <button class="btn" id="ntds-gen">Show extraction commands</button>
+  </div>
+  <div class="out" id="ntds-out"><button class="copyout" data-copy="ntds-out">Copy</button>Commands…</div>
+</section>

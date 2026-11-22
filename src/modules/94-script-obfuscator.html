@@ -1,0 +1,18 @@
+<section class="module-panel" id="m-script-obfuscator" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Payload Encoding Lab <span style="color:var(--muted);font-weight:400;font-size:13px;">— reversible text encoding, not execution or security-control evasion</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <p class="muted">Encode or decode text samples locally for analysis and interoperability. Encoding does not encrypt, conceal activity from security products, or make scripts safe to execute. No input is executed. With two layers, encoding applies the first then the second; decoding reverses that order.</p>
+    <label for="ob-in">Input text</label>
+    <textarea class="field" id="ob-in" placeholder="Paste a sample to encode or decode…" style="min-height:120px;"></textarea>
+    <div class="row" style="margin:10px 0;">
+      <label for="ob-method">Encoding</label>
+      <select class="field" id="ob-method"><option value="base64">Base64 (UTF-8)</option><option value="hex">Hex (UTF-8)</option><option value="url">URL component (UTF-8)</option></select>
+      <label for="ob-second">Second layer (optional)</label>
+      <select class="field" id="ob-second"><option value="none">None — single transformation</option><option value="base64">Base64 (UTF-8)</option><option value="hex">Hex (UTF-8)</option><option value="url">URL component (UTF-8)</option></select>
+      <label for="ob-direction">Operation</label>
+      <select class="field" id="ob-direction"><option value="encode">Encode</option><option value="decode">Decode</option></select>
+    </div>
+    <button class="btn" id="ob-run">Transform text</button>
+  </div>
+  <div class="out" id="ob-out"><button class="copyout" data-copy="ob-out">Copy</button>Enter text and select a transformation.</div>
+</section>

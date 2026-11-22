@@ -1,0 +1,11 @@
+<section class="module-panel" id="m-kerberoast" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Kerberoast / AS-REP Roasting Helper <span style="color:var(--muted);font-weight:400;font-size:13px;">— SPN enumeration, ticket-request abuse reference</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="kr-mode" value="kerberoast" checked> Kerberoasting</label><label class="chk"><input type="radio" name="kr-mode" value="asrep"> AS-REP roasting</label></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="kr-domain" placeholder="Target domain (CORP.LOCAL)" style="flex:1;min-width:240px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="kr-spn"> Enumerate SPNs</label><label class="chk"><input type="checkbox" id="kr-account"> Accounts with SPNs</label><label class="chk"><input type="checkbox" id="kr-request"> TGS request reference</label></div>
+    <div class="out" id="kr-tips" style="margin-bottom:8px;font-size:12px;color:var(--muted);">Tips appear here after you select options.</div>
+    <button class="btn" id="kr-gen">Generate commands</button>
+  </div>
+  <div class="out" id="kr-out"><button class="copyout" data-copy="kr-out">Copy</button>Commands & tickets…</div>
+</section>

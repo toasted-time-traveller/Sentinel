@@ -1,0 +1,11 @@
+Module A,Module B,Overlap,Distinct capability,Decision,Verification status
+ELF / PE Header Parser,PE Header Analyzer,PE header and section inspection,First supports ELF; second offers PE-specific section entropy and selectable outputs,KEEP BOTH pending tested feature merge,Source inspected; browser not tested
+Hexdump / File-ID,ELF / PE Header Parser,Executable identification,First produces byte-level hexdump; second parses executable headers,KEEP BOTH,Source inspected; browser not tested
+Encoder / Decoder,Payload Encoding Lab,Base64 and hex text encoding,First has broad single-step codecs; second composes reversible layers,KEEP BOTH,Prior encoding tests passed; browser not tested
+Magic Decoder,Payload Encoding Lab,Layered decoding,Magic auto-detects unknown input; Lab uses user-chosen transformations,KEEP BOTH,Functionality distinction documented; browser not tested
+IPv4 Subnet Calculator,CIDR Merge / Overlap / VLSM,IPv4 CIDR calculations,First inspects one subnet; second combines and allocates ranges,KEEP BOTH,Source feature distinction; browser not tested
+DNS + Multi-Resolver + CT,SPF / DKIM / DMARC Analyzer,DNS record queries,First generic DNS and CT; second interprets mail authentication policy,KEEP BOTH,Source feature distinction; browser not tested
+Secret Scanner,Source Code Scanner,Secret-pattern matching,First focuses secrets and redaction; second looks for source vulnerabilities,REVIEW SHARED PATTERNS,Not fully verified
+URL / Phishing Analyzer,URL Shortener Expander,URL checks,First evaluates URL indicators; second resolves redirect chains,KEEP BOTH,Source feature distinction; browser not tested
+Reference Sheet,Port & Service Reference,Port information,First broad static reference; second dedicated port data,REVIEW POSSIBLE MERGE,Not fully verified
+PE Header Analyzer,Entropy Analyzer,Entropy analysis,First PE sections; second generic file entropy,KEEP BOTH pending feature consolidation,Source feature distinction; browser not tested

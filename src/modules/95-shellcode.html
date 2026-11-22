@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-shellcode" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Shellcode Formatter <span style="color:var(--muted);font-weight:400;font-size:13px;">— raw shellcode to C array, Python bytes, hex, base64</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="sc-in" placeholder="Paste shellcode (hex bytes, e.g. \x90\x90\xcc)…" style="min-height:80px;"></textarea></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="sc-fmt" value="c" checked> C array</label><label class="chk"><input type="radio" name="sc-fmt" value="py"> Python bytes</label><label class="chk"><input type="radio" name="sc-fmt" value="hex"> Hex string</label><label class="chk"><input type="radio" name="sc-fmt" value="b64"> Base64</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="sc-clean"> Accept \x / 0x / commas</label><label class="chk"><input type="checkbox" id="sc-sc"> Show size</label></div>
+    <button class="btn" id="sc-gen">Format shellcode</button>
+  </div>
+  <div class="out" id="sc-out"><button class="copyout" data-copy="sc-out">Copy</button>Data-only formatting; bytes are never executed.</div>
+</section>

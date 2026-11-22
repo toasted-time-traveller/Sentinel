@@ -1,0 +1,9 @@
+<section class="module-panel" id="m-url-expander" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">URL Shortener Expander <span style="color:var(--muted);font-weight:400;font-size:13px;">— resolve t.co, bit.ly, tinyurl chains</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="ue-urls" placeholder="Paste short URLs (one per line)…" style="min-height:80px;"></textarea></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ue-follow"> Follow redirects</label><label class="chk"><input type="checkbox" id="ue-final"> Show final destination</label><label class="chk"><input type="checkbox" id="ue-threat"> Threat indicators</label><span class="pill" style="background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent);font-size:11px;margin-left:6px;">NETWORK</span></div>
+    <button class="btn" id="ue-expand">Expand URLs</button>
+  </div>
+  <div class="out" id="ue-out"><button class="copyout" data-copy="ue-out">Copy</button>Expanded URLs…</div>
+</section>

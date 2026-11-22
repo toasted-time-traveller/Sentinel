@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-wifi-handshake" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Wi-Fi Handshake Analyzer <span style="color:var(--muted);font-weight:400;font-size:13px;">— extract EAPOL fields, PSK cracking hints</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input type="file" id="wh-cap" accept=".cap,.pcap,.pcapng"><label class="chk" style="margin-left:8px;">Load capture file</label></div>
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="wh-hex" placeholder="Or paste EAPOL hex dump here…" style="min-height:80px;"></textarea></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="wh-eapol"> Parse EAPOL frames</label><label class="chk"><input type="checkbox" id="wh-psk"> PSK cracking hints</label><label class="chk"><input type="checkbox" id="wh-wpa3"> WPA3 notes</label></div>
+    <button class="btn" id="wh-analyze">Analyze capture</button>
+  </div>
+  <div class="out" id="wh-out"><button class="copyout" data-copy="wh-out">Copy</button>Analysis…</div>
+</section>

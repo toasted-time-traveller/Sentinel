@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-string-extractor" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">String Extractor <span style="color:var(--muted);font-weight:400;font-size:13px;">— extract ASCII and Unicode strings from binary uploads with offsets</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input type="file" id="se-file"><label class="chk" style="margin-left:8px;">Upload binary</label></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="se-min" placeholder="Minimum string length" value="4" style="max-width:120px;"><label class="chk"><input type="checkbox" id="se-ascii" checked> ASCII</label><label class="chk"><input type="checkbox" id="se-unicode"> Unicode (UTF-16LE)</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="se-offset"> Show offsets</label><label class="chk"><input type="checkbox" id="se-hex"> Show hex</label></div>
+    <button class="btn" id="se-extract">Extract strings</button>
+  </div>
+  <div class="out" id="se-out"><button class="copyout" data-copy="se-out">Copy</button>Extracted strings…</div>
+</section>

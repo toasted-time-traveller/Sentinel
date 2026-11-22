@@ -1,0 +1,11 @@
+<section class="module-panel" id="m-wordlist-gen" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Wordlist Generator <span style="color:var(--muted);font-weight:400;font-size:13px;">— rules-based from keywords (leetspeak, years, special chars)</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="wl-keywords" placeholder="Keywords (one per line, e.g. company, season, city)…" style="min-height:80px;"></textarea></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="wl-leet" checked> Leetspeak</label><label class="chk"><input type="checkbox" id="wl-years" checked> Years (2020-2026)</label><label class="chk"><input type="checkbox" id="wl-caps"> Capitalization</label><label class="chk"><input type="checkbox" id="wl-special"> Special chars</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="wl-seasons"> Seasons</label><label class="chk"><input type="checkbox" id="wl-reverse"> Reversed words</label><label class="chk"><input type="checkbox" id="wl-combine"> Combine keywords</label></div>
+    <input class="field" id="wl-limit" placeholder="Max words (0 = unlimited)" value="5000" style="max-width:140px; margin-top:8px;">
+    <button class="btn" id="wl-gen">Generate Wordlist</button>
+  </div>
+  <div class="out" id="wl-out"><button class="copyout" data-copy="wl-out">Copy</button>Generated wordlist…</div>
+</section>

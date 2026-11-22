@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-sandbox-evasion" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Sandbox Evasion Text Indicator Scanner <span style="color:var(--muted);font-weight:400;font-size:13px;">— heuristic matching of pasted text, not binary analysis</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="sa-username"> Username checks</label><label class="chk"><input type="checkbox" id="sa-computername"> Computer name checks</label><label class="chk"><input type="checkbox" id="sa-sleep"> Sleep / timing</label><label class="chk"><input type="checkbox" id="sa-cpu"> CPU / core count</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="sa-disk"> Disk size</label><label class="chk"><input type="checkbox" id="sa-mac"> MAC address</label><label class="chk"><input type="checkbox" id="sa-sandbox"> Known sandbox artifacts</label><label class="chk"><input type="checkbox" id="sa-useragent"> User-agent strings</label></div>
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="sa-patterns" placeholder="Paste extracted strings, logs or source text to scan…" style="min-height:60px;"></textarea></div>
+    <button class="btn" id="sa-check">Scan pasted text for indicators</button>
+  </div>
+  <div class="out" id="sa-out"><button class="copyout" data-copy="sa-out">Copy</button>Paste text and select indicator categories to begin.</div>
+</section>

@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-egress-tester" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Egress Tester <span style="color:var(--muted);font-weight:400;font-size:13px;">— DNS exfil, HTTP POST exfil simulation, ICMP tunneling concepts</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="eg-method" value="dns" checked> DNS TXT exfil</label><label class="chk"><input type="radio" name="eg-method" value="http"> HTTP POST exfil</label><label class="chk"><input type="radio" name="eg-method" value="icmp"> ICMP tunneling</label></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="eg-domain" placeholder="Exfil domain (your-collab.site)" style="flex:1;min-width:240px;"><input class="field" id="eg-data" placeholder="Data to exfiltrate" style="flex:1;min-width:200px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="eg-encode"> Base64-encode data</label><label class="chk"><input type="checkbox" id="eg-chunk"> Chunk data</label><label class="chk"><input type="checkbox" id="eg-detect"> Detection tips</label></div>
+    <button class="btn" id="eg-gen">Show exfil commands</button>
+  </div>
+  <div class="out" id="eg-out"><button class="copyout" data-copy="eg-out">Copy</button>Exfil commands / payloads…</div>
+</section>

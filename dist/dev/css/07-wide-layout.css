@@ -1,0 +1,19 @@
+/* Wide-monitor & responsive layout fixes — no forced vertical scrollbars */
+/* Allow the page to breathe on ultrawide displays; modules grow with content */
+main{min-width:320px;max-width:none}
+.module-panel{margin-bottom:18px;overflow-y:visible}
+.section-wrap{display:flex;flex-direction:column;gap:12px}
+.two-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.three-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.field-full{width:100%}
+.half{width:calc(50% - 8px)}
+.third{width:calc(33.33% - 8px)}
+/* Prevent horizontal scrolling on very narrow screens while using width on wide ones */
+@media(min-width:1400px){
+  main{min-width:420px}
+  .module-panel{margin-bottom:22px}
+}
+/* Ensure overlays/toasts don't cause scrollbars */
+#toast{position:fixed;top:16px;right:16px;z-index:60}
+#palette{position:fixed;top:70px;left:50%;transform:translateX(-50%);z-index:50}
+html,body{overflow-x:hidden}

@@ -1,0 +1,11 @@
+<section class="module-panel" id="m-golden-ticket" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Silver / Golden Ticket Builder <span style="color:var(--muted);font-weight:400;font-size:13px;">— ticket structure, forged-ticket examples (educational)</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="gt-type" value="silver" checked> Silver ticket</label><label class="chk"><input type="radio" name="gt-type" value="golden"> Golden ticket</label></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="gt-domain" placeholder="Domain (CORP.LOCAL)" style="flex:1;min-width:200px;"><input class="field" id="gt-user" placeholder="Impersonated user" style="flex:1;min-width:200px;"></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="gt-service" placeholder="Service (for silver, e.g. cifs/fileserver)" style="flex:1;min-width:200px;"><input class="field" id="gt-key" placeholder="Target service NTLM hash / KRBTGT hash" style="flex:1;min-width:200px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="gt-sid"> Custom SID</label><label class="chk"><input type="checkbox" id="gt-groups"> Group SIDs</label><label class="chk"><input type="checkbox" id="gt-ticket"> Endian / ticket flags</label></div>
+    <button class="btn" id="gt-gen">Build ticket</button>
+  </div>
+  <div class="out" id="gt-out"><button class="copyout" data-copy="gt-out">Copy</button>Ticket commands & hex…</div>
+</section>

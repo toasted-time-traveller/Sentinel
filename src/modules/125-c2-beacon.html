@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-c2-beacon" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">C2 Beacon Simulator <span style="color:var(--muted);font-weight:400;font-size:13px;">— generate fake HTTP beaconing patterns for blue-team detection tuning</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="c2-interval" placeholder="Beacon interval (seconds)" value="60" style="max-width:140px;"><input class="field" id="c2-jitter" placeholder="Jitter (±%)" value="20" style="max-width:120px;"><input class="field" id="c2-count" placeholder="Number of beacons" value="10" style="max-width:120px;"></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="c2-uri" placeholder="Beacon URI path" value="/api/ping" style="flex:1;min-width:240px;"><input class="field" id="c2-ua" placeholder="User-Agent" value="Mozilla/5.0" style="flex:1;min-width:200px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="c2-post"> POST body</label><label class="chk"><input type="checkbox" id="c2-encode"> Base64 body</label><label class="chk"><input type="checkbox" id="c2-keys"> Random URI keys</label></div>
+    <button class="btn" id="c2-gen">Generate beacon pattern</button>
+  </div>
+  <div class="out" id="c2-out"><button class="copyout" data-copy="c2-out">Copy</button>Beacon traffic sample…</div>
+</section>

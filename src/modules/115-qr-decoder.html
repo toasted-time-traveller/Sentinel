@@ -1,0 +1,9 @@
+<section class="module-panel" id="m-qr-decoder" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">QR Code Phishing Decoder <span style="color:var(--muted);font-weight:400;font-size:13px;">— decode QR image payload URL without opening it</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input type="file" id="qr-img" accept="image/*"><label class="chk" style="margin-left:8px;">Upload QR image</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="qr-url"> Extract URL</label><label class="chk"><input type="checkbox" id="qr-wifi"> Wi-Fi config</label><label class="chk"><input type="checkbox" id="qr-text"> Plain text</label><label class="chk"><input type="checkbox" id="qr-suspicious"> Flag suspicious URLs</label></div>
+    <button class="btn" id="qr-decode">Decode QR</button>
+  </div>
+  <div class="out" id="qr-out"><button class="copyout" data-copy="qr-out">Copy</button>Decoded content…</div>
+</section>

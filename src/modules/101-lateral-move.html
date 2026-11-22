@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-lateral-move" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Lateral Movement Map <span style="color:var(--muted);font-weight:400;font-size:13px;">— techniques, prerequisites, command reference</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="lm-psexec"> PsExec</label><label class="chk"><input type="checkbox" id="lm-wmi"> WMI</label><label class="chk"><input type="checkbox" id="lm-winrm"> WinRM</label><label class="chk"><input type="checkbox" id="lm-ssh"> SSH</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="lm-rdp"> RDP</label><label class="chk"><input type="checkbox" id="lm-pth"> Pass-the-Hash</label><label class="chk"><input type="checkbox" id="lm-ptt"> Pass-the-Ticket</label><label class="chk"><input type="checkbox" id="lm-over"> Overpass-the-Hash</label></div>
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="lm-target" placeholder="Target host" style="flex:1;min-width:200px;"><input class="field" id="lm-cred" placeholder="Credential / hash" style="flex:1;min-width:200px;"></div>
+    <button class="btn" id="lm-gen">Generate commands</button>
+  </div>
+  <div class="out" id="lm-out"><button class="copyout" data-copy="lm-out">Copy</button>Lateral movement commands…</div>
+</section>

@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-jwt-attack" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">JWT Attack Toolkit <span style="color:var(--muted);font-weight:400;font-size:13px;">— none/alg confusion, key confusion, tamper, brute-force</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="jwa-mode" value="none" checked> none → HS256</label><label class="chk"><input type="radio" name="jwa-mode" value="ksconf"> Key confusion (RS→HS)</label><label class="chk"><input type="radio" name="jwa-mode" value="kid"> KID confusion</label></div>
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="jwa-token" placeholder="Paste a JWT (header.payload.signature)…" style="min-height:60px;margin-bottom:8px;"></textarea><input class="field" id="jwa-secret" placeholder="HMAC secret (for brute / HS256) or public key PEM (for RS→HS)" style="margin-bottom:8px;"></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="jwa-admin"> Set admin=true in payload</label><label class="chk"><input type="checkbox" id="jwa-noexp"> Remove exp claim</label></div>
+    <button class="btn" id="jwa-gen">Build JWT</button>
+  </div>
+  <div class="out" id="jwa-out"><button class="copyout" data-copy="jwa-out">Copy</button>Forged JWT…</div>
+</section>

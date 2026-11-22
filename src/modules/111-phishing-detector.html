@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-phishing-detector" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Phishing Kit Detector <span style="color:var(--muted);font-weight:400;font-size:13px;">— YARA-style rules for obfuscated JS, credential forms, homoglyphs</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="pk-html" placeholder="Paste HTML/JS source to scan…" style="min-height:120px;"></textarea></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="pk-obfuscate"> Obfuscated JS</label><label class="chk"><input type="checkbox" id="pk-creds"> Credential form fields</label><label class="chk"><input type="checkbox" id="pk-homoglyph"> Unicode homoglyphs</label><label class="chk"><input type="checkbox" id="pk-punycode"> Punycode domains</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="pk-brand"> Brand impersonation hints</label><label class="chk"><input type="checkbox" id="pk-shorturl"> URL shorteners</label><label class="chk"><input type="checkbox" id="pk-eval"> eval / document.write</label></div>
+    <button class="btn" id="pk-scan">Scan source</button>
+  </div>
+  <div class="out" id="pk-out"><button class="copyout" data-copy="pk-out">Copy</button>Findings…</div>
+</section>

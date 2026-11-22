@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-pe-analyzer" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">PE Header Analyzer <span style="color:var(--muted);font-weight:400;font-size:13px;">— real local DOS/COFF/section inspection; imports/exports/resources not implemented</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input type="file" id="pe-file" accept=".exe,.dll,.sys,.bin"><label class="chk" style="margin-left:8px;">Upload PE file</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="pe-dos"> DOS header</label><label class="chk"><input type="checkbox" id="pe-coff"> COFF header</label><label class="chk"><input type="checkbox" id="pe-sections"> Section table</label><label class="chk"><input type="checkbox" id="pe-imports"> Imports</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="pe-exports"> Exports</label><label class="chk"><input type="checkbox" id="pe-entropy"> Section entropy</label><label class="chk"><input type="checkbox" id="pe-resources"> Resources</label></div>
+    <button class="btn" id="pe-parse">Parse PE</button>
+  </div>
+  <div class="out" id="peout-out"><button class="copyout" data-copy="peout-out">Copy</button>PE analysis…</div>
+</section>

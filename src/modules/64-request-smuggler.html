@@ -1,0 +1,11 @@
+<section class="module-panel" id="m-request-smuggler" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">HTTP Request Smuggler <span style="color:var(--muted);font-weight:400;font-size:13px;">— CL.TE / TE.CL payload builder</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="rs-type" value="clte" checked> CL.TE</label><label class="chk"><input type="radio" name="rs-type" value="tecl"> TE.CL</label></div>
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="rs-front" placeholder="Front-end request (headers only, omit body)" style="min-height:80px;"></textarea></div>
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="rs-smuggle" placeholder="Smuggled request (what back-end sees)" style="min-height:60px;"></textarea></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="rs-crlf"> Show CRLF as \r\n</label></div>
+    <button class="btn" id="rs-smug-gen">Build request</button>
+  </div>
+  <div class="out" id="rs-out"><button class="copyout" data-copy="rs-out">Copy</button>Raw HTTP…</div>
+</section>

@@ -1,0 +1,10 @@
+<section class="module-panel" id="m-subdomain-perm" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">Subdomain Permutation Engine <span style="color:var(--muted);font-weight:400;font-size:13px;">— generate likely subdomains from a base domain</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><input class="field" id="sp-domain" placeholder="example.com" style="flex:1;min-width:200px;"><button class="btn" id="sp-gen">Generate</button></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="sp-common" checked> Common (www, mail, api, dev)</label><label class="chk"><input type="checkbox" id="sp-devops" checked> DevOps (staging, test, vpn, git)</label><label class="chk"><input type="checkbox" id="sp-cloud"> Cloud (s3, blob, storage)</label></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="sp-bitsquatting"> Bitsquatting</label><label class="chk"><input type="checkbox" id="sp-homoglyph"> Homoglyph / IDN</label><label class="chk"><input type="checkbox" id="sp-typosquat"> Typosquatting</label></div>
+    <div class="out" id="sp-count" style="margin-bottom:8px;font-size:12px;color:var(--muted);">0 candidates</div>
+  </div>
+  <div class="out" id="sp-out"><button class="copyout" data-copy="sp-out">Copy</button>Generated subdomains…</div>
+</section>

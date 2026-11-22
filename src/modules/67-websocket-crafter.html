@@ -1,0 +1,11 @@
+<section class="module-panel" id="m-websocket-crafter" style="display:none;">
+  <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;">WebSocket Frame Crafter <span style="color:var(--muted);font-weight:400;font-size:13px;">— build, mask, and decode WebSocket frames</span></h2>
+  <div class="card" style="margin-bottom:12px;">
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="radio" name="ws-dir" value="text" checked> Text frame</label><label class="chk"><input type="radio" name="ws-dir" value="binary"> Binary frame</label><label class="chk"><input type="radio" name="ws-dir" value="close"> Close frame</label><label class="chk"><input type="radio" name="ws-dir" value="ping"> Ping</label></div>
+    <div class="row" style="margin-bottom:10px;"><textarea class="field" id="ws-payload" placeholder="Frame payload (text or hex for binary)…" style="min-height:60px;"></textarea></div>
+    <div class="row" style="margin-bottom:10px;"><label class="chk"><input type="checkbox" id="ws-mask" checked> Mask frame</label><label class="chk"><input type="checkbox" id="ws-fin"> FIN bit</label><input class="field" id="ws-opcode" placeholder="Opcode (hex)" value="1" style="max-width:120px;"></div>
+    <textarea class="field" id="ws-raw" placeholder="Paste raw WebSocket bytes (hex) to decode…" style="min-height:60px;margin-top:8px;"></textarea>
+    <button class="btn" id="ws-gen">Build frame</button>
+  </div>
+  <div class="out" id="ws-out"><button class="copyout" data-copy="ws-out">Copy</button>Frame hex / decoded…</div>
+</section>
